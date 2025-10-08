@@ -1,0 +1,22 @@
+services:
+  issuance:
+    build: ./issuance-service
+    container_name: issuance
+    ports:
+      - "3001:3000" # host 3001 -> issuance 3000
+    environment:
+      - WORKER_ID=issuance-worker-1
+      - DATA_FILE=/data/issued.json
+    volumes:
+      - ./data:/data
+
+  verification:
+    build: ./verification-service
+    container_name: verification
+    ports:
+      - "3002:3000" # host 3002 -> verification 3000
+    environment:
+      - WORKER_ID=verification-worker-1
+      - DATA_FILE=/data/issued.json
+    volumes:
+      - ./data:/data
