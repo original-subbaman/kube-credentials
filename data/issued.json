@@ -7,5 +7,13 @@
     },
     "issuedAt": "2025-10-08T11:17:33.550Z",
     "workerId": "issuance-worker-1"
+  },
+  "b56780fba8ab83e8758457f6ed06860eb995916a5dc65972049a56f4639e23a3": {
+    "credentialId": "b56780fba8ab83e8758457f6ed06860eb995916a5dc65972049a56f4639e23a3",
+    "credentialJSON": {
+      "name": "kushang"
+    },
+    "issuedAt": "2025-10-11T16:51:47.817Z",
+    "workerId": "issuance-worker-1"
   }
 }
